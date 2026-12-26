@@ -8,3 +8,4 @@ Before planning or editing, check every row for a glob matching the file's path 
 | app/Http/** | .ai/rules/http.md |
 | app/Providers/** | .ai/rules/providers.md |
 | routes/** | .ai/rules/routes.md |
+| tests/** | .ai/rules/tests.md |
